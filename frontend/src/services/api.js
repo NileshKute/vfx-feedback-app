@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'http://172.22.9.9:5000/api'
+  baseURL: 'http://192.168.1.108:5000/api'
 });
 
 let lastRefresh = Date.now();
@@ -15,7 +15,7 @@ API.interceptors.request.use(async (config) => {
     // Refresh token every 3 minutes of activity
     if (Date.now() - lastRefresh > 3 * 60 * 1000 && !config.url.includes('/auth/refresh')) {
       try {
-        const response = await axios.post('http://172.22.9.9:5000/api/auth/refresh', {}, {
+        const response = await axios.post('http://192.168.1.108:5000/api/auth/refresh', {}, {
           headers: { Authorization: `Bearer ${token}` }
         });
         localStorage.setItem('token', response.data.token);

@@ -168,7 +168,7 @@ const AllFeedback = ({ user }) => {
           <Button
             icon={<DownloadOutlined />}
             onClick={() => {
-              let url = 'http://localhost:5000/api/feedback/export';
+              let url = 'http://192.168.1.108:5000/api/feedback/export';
               const params = [];
               if (filterMonth) {
                 params.push(`month=${filterMonth.month() + 1}`);

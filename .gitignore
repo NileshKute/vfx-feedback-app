@@ -1,7 +1,7 @@
-# Environment and secrets (do not commit)
-.env
-.env.*
-*.env
+# Environment and secrets (do not commit) - uncomment to ignore .env
+# .env
+# .env.*
+# *.env
 
 # Dependencies
 node_modules/
