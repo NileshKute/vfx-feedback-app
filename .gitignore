@@ -1,0 +1,14 @@
+# Environment and secrets (do not commit)
+.env
+.env.*
+*.env
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+
+# Build / output
+frontend/build/
+*.pyc
+.DS_Store
